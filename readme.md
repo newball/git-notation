@@ -2,17 +2,17 @@
 
 Version 1
 
-The aim of Git Notation is to improve the notation used for commit messages. The idea is to provide a standard to sort through, review, and organize commits. The overall goal is to better manage what has been done throughout the course of a projects lifespan with a clear indication of what was worked on, which work has been performed, and what has changed.
+Git Notation aims to improve how commit messages are written. The aim is to establish a convention for sorting, reviewing, and organizing commits using symbols and keywords. Ultimately, the goal is to effectively manage project progress by providing a clear overview of the actions taken within a project.
 
 ## Description
 
-Git Notation uses a symbol and keyword based commit prefix as an indication of the type of activity that has occured in the project.
+Git Notation uses a symbol and keyword-based commit prefix as an indication of the type of activity that has occurred in the project.
 
-For the full list, see the [full list of symbols and keywords](#notation-symbols-and-keywords).
+For the full list, see the [list of symbols and keywords](#notation-symbols-and-keywords).
 
 ## Commit Message Strucutre
 
-Followig the Conventional Commits specification, commit messages shoule be structured as follows:
+Followig the (Conventional Commits specification)[https://www.conventionalcommits.org], commit messages shoule be structured as follows:
 
 ```
 <type>[optional scope]: <description>
@@ -24,29 +24,29 @@ Followig the Conventional Commits specification, commit messages shoule be struc
 
 ### Details
 
-The first line of your commit message should use the use the appropriate symbol or keyword followed by a colon (`:`). Keywords are meant to be in FULL CAPS.
+The first line of your commit message should use the use the appropriate symbol or keyword followed by a colon (`:`). Keywords written in FULL CAPS.
 
-The recomended length for the first line of a commit message should be no longer than 72 characters. However this is not a hard limit (it just helps reading things).
+The recomended length for the first line of a commit message should be no longer than 72 characters. However this is not a hard limit (it helps reading things).
 
-If used, the `[optional scope]` of your commit message should detail which area of your project the commit affects, and should be within brackers (`[]`). There should not be a space between the symbol or keyword and the optional scope.
+If used, the `[optional scope]` of your commit message should detail the area of your project the commit affects, and should be within brackers (`[]`). There should not be a space between the symbol or keyword and the optional scope.
 
 ## Notation Symbols and Keywords
 
-These are the list of symbols and keywords within the Git Notation specification.
+These are the symbols and keywords defined in the Git Notation specification.
 
 ### Addition
 
-- `+:` or `ADD:`: indicates an addition such as a new feature, files, functions, etc. The idea here is to indicate something has been added to the project.
+- `+:` or `ADD:`: indicates an addition such as a new feature, files, functions, etc.
 - `NEW:`: Emphasizes the introduction of something that is specifically new, such as a major feature.
 
 #### Examples
 
 ```
-+ [auth]: Add OAuth2 login support
++ [auth]: OAuth2 login support
 ```
 
 ```
-ADD[UI]: Introduce dark mode toggle
+ADD[UI]: Dark mode toggle
 
 Added a dark mode toggle in user settings.
 Includes support for system preference detection.
@@ -58,18 +58,18 @@ NEW[database]: Add migrations for new user roles
 
 ### Removal
 
-- `-:` or `DEL:`: indicates a removal and can include any sort of removal such as: removing a feature, files, function, etc. The idea here is to indicate something has been removed from the project.
+- `-:` or `DEL:`: indicates a removal such as a feature, files, function, etc.
 - `REM:`: Emphasies the removal of something, commonly used for removed assets, files, obsolete code or specific functions.
 
 ```
--[auth]: Remove legacy authentication system
+-[auth]: Legacy authentication system
 
 Deprecated the old token-based authentication.
 All authentication now uses OAuth2.
 ```
 
 ```
-REM[docs]: Delete outdated API documentation
+REM[docs]: Outdated API documentation
 
 Removed old API docs that referenced deprecated endpoints.
 New documentation has been added in a separate commit.
@@ -82,7 +82,7 @@ New documentation has been added in a separate commit.
 - `UPD:`: Ephasis on updates. Useful for when there's an update to a library, version bumps, assets or underlying systems.
 
 ```
-~: Update user settings UI
+~: User settings UI
 
 Refactored settings layout for better UX.
 Now includes a collapsible sidebar.
@@ -102,14 +102,14 @@ DIF[database]: Optimize query performance for user search
 ### Fix
 
 - `!:` or `FIX:`: indicates a fix to a bug or an issue that has arisen. This notation is meant to resolve existing problems rather than introduce changes.
-- `!!:` or `BUG:` two exclamationmarks indicate a BUG fix specifically. This is meant to help track specific issues.
+- `!!:` or `BUG:` indicates a BUG fix specifically. This is meant to help track specific issues.
 
 ```
 ![checkout]: Fix discount code validation issue
 ```
 
 ```
-BUG[API]: Resolve CORS issue for external clients
+BUG[API]: CORS issue for external clients
 
 Updated response headers to allow cross-origin requests.
 Fixes #456
@@ -117,8 +117,8 @@ Fixes #456
 
 ### Comment
 
-- `*:` (star symbol) or `NOTE:`: indicates a comment. Meant to be used to provite commentary, developmen notes (such as first commits), or something worth documenting in the projects history.
-- `%&!:` or `UGH:`: frustrations, roadblocks, and unexpected challanges happen. This is how you indicate it. Useful for project documentation.
+- `*:` or `NOTE:`: indicates a comment. Meant to be used to provite commentary, development notes (such as first commits), or something worth documenting in the projects history.
+- `%&!:` or `UGH:`: frustrations, roadblocks, and unexpected challanges happen. This is how you indicate it. Useful for project documentation (or venting).
 - `???:` or `WHY:`: indicates confusion or something that doesn't make sense post change. Useful for documentation.
 - `\o/:` or `YAY:`: successes and achievements do happen! THis is how it should be indicated! Useful for documeation.
 
