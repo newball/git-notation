@@ -6,10 +6,7 @@ The aim of Git Notation is to improve the notation used for commit messages. The
 
 ## Description
 
-Git Notation uses a symbol or keyword based commit prefix as an indication of the type of activity that has occured in the project.
-
-- The symbols used are: `+`, `-`, `~`, `!`, `*`
-- The keywords used are: `ADD:`, `DEL:` `CNG:`, `FIX:`, `NOTE:`
+Git Notation uses a symbol and keyword based commit prefix as an indication of the type of activity that has occured in the project.
 
 For the full list, see the [full list of symbols and keywords](#notation-symbols-and-keywords).
 
