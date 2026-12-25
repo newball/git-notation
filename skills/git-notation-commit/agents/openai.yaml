@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Notation Commits"
+  short_description: "Draft Git Notation V2 commit messages"
+  default_prompt: "Use $git-notation-commit to inspect my changes and draft a Git Notation V2 commit message."

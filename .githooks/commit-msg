@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+
+if [ ! -x ./node_modules/.bin/commitlint ]; then
+  echo "Git Notation needs commitlint. See 'Enable checks in a Git Notation clone' in readme.md." >&2
+  exit 1
+fi
+
+./node_modules/.bin/commitlint --extends @commitlint/config-conventional --edit "$1"
+exec node scripts/check-signals.mjs "$1"
