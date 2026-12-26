@@ -187,3 +187,9 @@ cp -R skills/git-notation-commit ~/.codex/skills/
 ```
 
 In Codex, ask for a draft with “Use $git-notation-commit to draft a commit message for my staged changes.”
+
+## License and attribution
+
+The [MIT License](LICENSE) covers Git Notation’s original guide, examples, scripts, tests, and Codex skill. It also covers the original Git Notation material in [v1.0.0](https://github.com/newball/git-notation/tree/v1.0.0) and [v2.0.0](https://github.com/newball/git-notation/tree/v2.0.0).
+
+Git Notation is an independent guide to [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) by the [Conventional Commits contributors](https://github.com/conventional-commits/conventionalcommits.org/graphs/contributors). The published specification retains its [Creative Commons Attribution 3.0 Unported](https://creativecommons.org/licenses/by/3.0/) license. Git Notation adds optional signals, migration guidance, and validation tools.
